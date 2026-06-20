@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Scan</title>
+<style>
+body{
+    background:black;
+    color:lime;
+    font-family:monospace;
+    text-align:center;
+    margin-top:100px;
+}
+</style>
+</head>
+<body>
+
+<h1>⚠ SYSTEM SCAN IN PROGRESS ⚠</h1>
+<p id="text">Scanning files...</p>
+
+<script>
+let messages = [
+    "Scanning photos...",
+    "Scanning videos...",
+    "Checking WhatsApp...",
+    "Analyzing system...",
+    "Preparing report...",
+    "😄 HAUWA TAFI ƘARFINKA!",
+    "❤️ Kuma ka sani cewa Hauwa ta Ismail ce.",
+    "😂 Wannan barkwanci ne kawai!"
+];
+
+let i = 0;
+setInterval(() => {
+    if(i < messages.length){
+        document.getElementById("text").innerHTML = messages[i];
+        i++;
+    }
+}, 1500);
+</script>
+
+</body>
+</html>
